@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sunbucks Waterloo",
+    "address": "58 Waterloo Road",
+    "city": "Burslem",
+    "postcode": "ST6 3EX",
+    "openingHours": "8am-8pm daily"
+  },
+  {
+    "name": "Sunbucks Moorland",
+    "address": "Moorland Road",
+    "city": "Burslem",
+    "postcode": "ST6 1JP",
+    "openingHours": "7am-9pm"
+  },
+  {
+    "name": "Sunbucks Market Place",
+    "address": "8 Market Place",
+    "city": "Burslem",
+    "postcode": "ST6 4AT",
+    "openingHours": "9am-7pm"
+  }
+]
